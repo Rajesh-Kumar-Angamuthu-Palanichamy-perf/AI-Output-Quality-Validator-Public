@@ -1,0 +1,17 @@
+thresholds:
+
+  low: 0.80
+
+  medium: 0.50
+
+  high: 0.00
+
+similarity_provider: semantic
+
+minimum_supported_claims: 1
+
+governance:
+  policies:
+    hallucination:
+      enabled: true
+      maximum_allowed_risk: MEDIUM

@@ -1,0 +1,7 @@
+# Development and test dependencies
+pytest>=9.0
+ruff>=0.15
+build>=1.0
+
+# Optional dashboard development
+streamlit>=1.40

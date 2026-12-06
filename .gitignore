@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Pytest
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Coverage
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python build artifacts
+dist/
+build/
+
+# Private EB1A case records
+docs/AOQV-EB1A-Evidence-Register-v1.0.md
+docs/AOQV-EB1A-Evidence-Register-v1.1.md
+
+# Generated Python package metadata
+*.egg-info/
+
+# Ruff cache
+.ruff_cache/
+.venv*/

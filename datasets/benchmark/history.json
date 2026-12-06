@@ -1,0 +1,15 @@
+[
+  {
+    "version": "v0.11.0",
+    "total_cases": 130,
+    "overall_accuracy": 1.0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "error_rate": 0.0,
+    "category_accuracy": {
+      "Hallucination": 1.0,
+      "Bias": 1.0,
+      "Toxicity": 1.0
+    }
+  }
+]

@@ -1,0 +1,5 @@
+default_model: llama3.1:8b
+
+supported_models:
+  - llama3.1:8b
+  - gemma3:4b

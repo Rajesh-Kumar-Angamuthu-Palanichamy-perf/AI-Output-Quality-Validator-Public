@@ -1,0 +1,4 @@
+minimum_overall_accuracy: 0.95
+maximum_error_rate: 0.05
+maximum_false_positives: 0
+maximum_false_negatives: 0

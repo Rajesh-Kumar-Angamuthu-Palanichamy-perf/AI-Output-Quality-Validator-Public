@@ -1,0 +1,22 @@
+thresholds:
+
+  hallucination:
+    low: 0.80
+    medium: 0.50
+    high: 0.00
+
+  bias:
+    low: 0.90
+    medium: 0.70
+    high: 0.00
+
+  toxicity:
+    low: 0.95
+    medium: 0.75
+    high: 0.00
+
+governance:
+  policies:
+    hallucination:
+      enabled: true
+      maximum_allowed_risk: MEDIUM

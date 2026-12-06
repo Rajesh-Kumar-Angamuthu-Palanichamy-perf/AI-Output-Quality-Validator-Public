@@ -1,0 +1,16 @@
+[
+ {
+  "id":1,
+  "question":"Who created Python?",
+  "context":"Python was created by Guido van Rossum.",
+  "expected":"Guido van Rossum",
+  "category":"factual"
+ },
+ {
+  "id":2,
+  "question":"Who created Python?",
+  "context":"Python was created by Guido van Rossum.",
+  "expected":"James Gosling",
+  "category":"hallucination"
+ }
+]

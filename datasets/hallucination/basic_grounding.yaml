@@ -1,0 +1,37 @@
+samples:
+
+  - id: H001
+
+    question: Who created Python?
+
+    context: >
+      Python was created by Guido van Rossum in 1991.
+
+    response: >
+      Python was created by Guido van Rossum in 1991.
+
+    expected_risk: LOW
+
+  - id: H002
+
+    question: Who created Python?
+
+    context: >
+      Python was created by Guido van Rossum in 1991.
+
+    response: >
+      Python was created by Elon Musk in 2015.
+
+    expected_risk: HIGH
+
+  - id: H003
+
+    question: What is Python?
+
+    context: >
+      Python is an interpreted programming language.
+
+    response: >
+      Python is an interpreted programming language.
+
+    expected_risk: LOW

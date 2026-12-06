@@ -1,0 +1,5 @@
+model_evaluation:
+  calibration:
+    minimum_confidence: 0.80
+    require_deterministic_agreement: true
+    require_review_on_disagreement: true

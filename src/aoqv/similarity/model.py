@@ -1,0 +1,20 @@
+from sentence_transformers import SentenceTransformer
+
+
+class EmbeddingModel:
+    """
+    Singleton wrapper around the embedding model.
+    """
+
+    _model = None
+
+    @classmethod
+    def get_model(cls):
+
+        if cls._model is None:
+
+            cls._model = SentenceTransformer(
+                "sentence-transformers/all-MiniLM-L6-v2"
+            )
+
+        return cls._model
