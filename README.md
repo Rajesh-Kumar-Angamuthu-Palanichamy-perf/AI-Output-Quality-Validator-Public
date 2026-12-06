@@ -495,9 +495,9 @@ require additional installation time and system resources.
 ### 1. Clone the repository
 
 ``` powershell
-git clone https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator.git
+git clone https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public.git
 
-cd AI-Output-Quality-Validator
+cd AI-Output-Quality-Validator-Public
 ```
 
 ### 2. Create and activate a virtual environment

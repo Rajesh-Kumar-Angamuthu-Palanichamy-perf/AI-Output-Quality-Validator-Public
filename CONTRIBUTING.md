@@ -1,4 +1,4 @@
-﻿# Contributing to AOQV
+# Contributing to AOQV
 
 Thank you for your interest in contributing to AI Output Quality Validator (AOQV).
 
@@ -15,9 +15,9 @@ AOQV is an AI quality and governance framework for evaluating AI-generated respo
 
 Clone the repository and navigate to the project directory:
 ```powershell
-git clone https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator.git
+git clone https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public.git
 
-cd AI-Output-Quality-Validator
+cd AI-Output-Quality-Validator-Public
 ```
 
 Create and activate a virtual environment:
