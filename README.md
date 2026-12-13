@@ -488,72 +488,81 @@ default.
 
 ## Installation
 
-### Prerequisites
+AOQV is available on PyPI and can be installed directly using pip.
 
--   Git
--   Python 3.10 or later
--   pip
+### 1. Standard installation (recommended)
 
-The project dependencies, including spaCy and Sentence Transformers, may
-require additional installation time and system resources.
+**Prerequisites**
+- Python 3.10 or later
+- pip
 
-### 1. Clone the repository
+Upgrade pip and install AOQV:
 
-``` powershell
+```powershell
+python -m pip install --upgrade pip
+python -m pip install ai-output-quality-validator
+```
+
+### 2. Install the spaCy English model
+
+AOQV uses the `en_core_web_sm` 3.8.0 model. Install it with:
+
+```powershell
+python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+```
+
+### 3. Optional: Install dashboard dependencies
+
+For a PyPI installation:
+
+```powershell
+python -m pip install "ai-output-quality-validator[dashboard]"
+```
+
+For a source installation, use:
+
+```powershell
+python -m pip install -e ".[dashboard]"
+```
+
+### 4. Developer installation (from GitHub)
+
+To contribute to AOQV or work with its source code:
+
+```powershell
 git clone https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public.git
 
 cd AI-Output-Quality-Validator-Public
 ```
 
-### 2. Create and activate a virtual environment
+Create and activate a virtual environment:
 
-``` powershell
+```powershell
 python -m venv .venv
 
 .\.venv\Scripts\Activate.ps1
 ```
 
-If PowerShell blocks activation because of the execution policy, use an
-appropriate policy permitted by your organization's security settings,
-or activate the environment using another supported method.
+If PowerShell blocks activation because of the execution policy, use an appropriate policy permitted by your organization's security settings, or activate the environment using another supported method.
 
-### 3. Upgrade pip and install AOQV
+Upgrade pip and install AOQV in editable mode:
 
-``` powershell
+```powershell
 python -m pip install --upgrade pip
-
 python -m pip install -e .
 ```
 
-### 4. Install the spaCy English model
+Install the spaCy English model using the command in Section 2.
 
-The project setup uses the `en_core_web_sm` 3.8.0 model. Install it
-with:
+### 5. Optional: Install development and test dependencies
 
-``` powershell
-python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
-```
+The repository's `requirements.txt` contains development/test tooling and the optional dashboard dependency.
 
-### 5. Optional: install dashboard dependencies
-
-The dashboard is provided as an optional project extra:
-
-``` powershell
-python -m pip install -e ".[dashboard]"
-```
-
-### 6. Optional: install development and test dependencies
-
-The repository's `requirements.txt` contains development/test tooling
-and the optional dashboard dependency. Install it when preparing a
-development environment:
-
-``` powershell
+```powershell
 python -m pip install -r requirements.txt
 ```
 
-The runtime dependencies for the installable package are declared
-separately in `pyproject.toml`.
+The runtime dependencies for the installable package are declared separately in `pyproject.toml`.
 
 ------------------------------------------------------------------------
 
