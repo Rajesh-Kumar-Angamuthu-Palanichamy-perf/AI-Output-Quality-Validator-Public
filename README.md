@@ -1,6 +1,7 @@
 # AI Output Quality Validator (AOQV)
 
 [![AOQV CI](https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/ai-output-quality-validator)](https://pypi.org/project/ai-output-quality-validator/)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
