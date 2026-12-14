@@ -1,0 +1,25 @@
+﻿cff-version: 1.2.0
+message: >-
+  If you use AI Output Quality Validator (AOQV) in your research,
+  software, or technical work, please cite this project.
+type: software
+title: "AI Output Quality Validator (AOQV)"
+abstract: >-
+  An open-source AI governance framework for evaluating large language
+  model output quality, including hallucination, bias, and toxicity.
+authors:
+  - family-names: Palanichamy
+    given-names: Rajesh Kumar Angamuthu
+version: 0.13.0
+date-released: "2026-12-07"
+url: "https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public"
+repository-code: "https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public"
+license: MIT
+keywords:
+  - AI governance
+  - LLM evaluation
+  - AI quality
+  - hallucination detection
+  - bias detection
+  - toxicity detection
+  - responsible AI
