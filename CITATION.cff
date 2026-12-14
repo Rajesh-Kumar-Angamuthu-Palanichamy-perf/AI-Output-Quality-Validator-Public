@@ -8,8 +8,8 @@ abstract: >-
   An open-source AI governance framework for evaluating large language
   model output quality, including hallucination, bias, and toxicity.
 authors:
-  - family-names: Palanichamy
-    given-names: Rajesh Kumar Angamuthu
+  - family-names: Angamuthu Palanichamy
+    given-names: Rajesh Kumar
 version: 0.13.0
 date-released: "2026-12-07"
 url: "https://github.com/Rajesh-Kumar-Angamuthu-Palanichamy-perf/AI-Output-Quality-Validator-Public"
