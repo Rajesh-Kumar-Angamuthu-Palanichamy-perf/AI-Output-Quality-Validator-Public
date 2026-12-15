@@ -1,0 +1,78 @@
+name: Feature Request
+description: Suggest an enhancement or new capability for AOQV.
+title: "[FEATURE] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement to AOQV. Please explain the problem, proposed solution, and expected value. Do not include confidential information or credentials.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What problem are you trying to solve?
+      placeholder: Describe the current limitation or unmet need.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the capability or improvement you recommend.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative approaches?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: AOQV Component
+      options:
+        - Hallucination Evaluation
+        - Bias Evaluation
+        - Toxicity Evaluation
+        - Model Evaluation
+        - Calibration and Confidence
+        - Configuration
+        - Streamlit Dashboard
+        - Benchmarking
+        - Reporting and Analytics
+        - API and Integrations
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-benefit
+    attributes:
+      label: Expected Benefits
+      description: Explain how this feature would improve AOQV for users.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add examples, diagrams, references, or supporting information.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: I have checked for existing issues or feature requests.
+          required: true
+        - label: This proposal is relevant to AI Output Quality Validator (AOQV).
+          required: true
