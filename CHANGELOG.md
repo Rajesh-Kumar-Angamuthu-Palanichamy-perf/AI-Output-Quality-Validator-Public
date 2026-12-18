@@ -2,7 +2,7 @@
 
 All notable changes to AI Output Quality Validator (AOQV) are documented here.
 
-## [0.13.0] - 2026-10-18
+## [0.13.0] - 2026-12-07
 
 ### Added
 - Structured audit records for evaluation executions.
